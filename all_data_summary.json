@@ -1,0 +1,20 @@
+{
+    "average_distance_from_origin": {
+        "Sandy": 7.096018235650229
+    },
+    "average_distance_from_x_axis": {
+        "Sandy": 1.9327152467643853
+    },
+    "average_distance_from_y_axis": {
+        "Sandy": 6.571310552425869
+    },
+    "average_x_crossings": {
+        "Sandy": 0.029770872567482738
+    },
+    "average_y_crossings": {
+        "Sandy": 0.08416295725617759
+    },
+    "find_first_exit_time": {
+        "Sandy": 27.666666666666668
+    }
+}

@@ -1,0 +1,25 @@
+A GUI simulation that integrates cartoon characters from the series SpongeBob SquarePants, Pokémon, and Dragon Ball,
+incorporating sound. The user can select the simulation world, the characters in it, and eventually see the environment
+they chose, including objects and characters, moving randomly on a two-dimensional board.
+
+Two additional types of objects have been added in addition to the magic gate and obstacle.
+The first object is a muddy area, which slows down any player who is inside it.
+The second object is an energy ball, which is customized to the selected world and speeds up the player for three moves
+when they pass through it.
+
+Three new moves: Two moves are attraction and repulsion, where another player is selected from the list of players.
+Move 5 is a step towards that player, and move 6 is a step in the opposite direction of that player’s location
+(moves 5 and 6 are not valid in a simulation with only one player).
+The third move is a "RESTART", where a player returns to the origin after trying to take a step 10 times unsuccessfully
+(likely because they are stuck in an obstacle environment).
+
+"SKIP" and "FREEZE" buttons that allow the user to stop the simulation during runtime or skip it.
+
+Shapes of square and circle for the objects.
+
+Option to choose 1-6 walkers in simulation.
+
+Adding sounds and songs of Spongebob, Dragonball and Pokemon to the simulation.
+
+You can watch an explanatory video about the project in Hebrew at the following link:
+https://www.youtube.com/watch?v=SSq8dlWqnFI
